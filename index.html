@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemini AI Chat Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><span class="robot-icon">🤖</span> Gemini AI Assistant</h1>
+            <button id="theme-toggle" class="theme-toggle">
+                <span class="moon-icon">🌙</span>
+            </button>
+        </header>
+
+        <div class="chat-container">
+            <div id="chat-box" class="chat-box">
+                <div class="welcome-message">
+                    <p><strong>Gemini AI:</strong> Hello! I'm here to help you. Ask me anything!</p>
+                </div>
+            </div>
+
+            <div class="input-area">
+                <input type="text" id="user-input" placeholder="Type your message here..." autocomplete="off">
+                <button id="send-btn" class="send-btn">
+                    <span class="send-icon">✈️</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
